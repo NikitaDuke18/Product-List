@@ -1,0 +1,15 @@
+@use "./variables" as variable;
+
+body {
+    background-color: variable.$rose-100;
+    font-size: variable.$font-size-default;
+    color: black;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
