@@ -1,3 +1,4 @@
+import { Desserts } from "./components/Desserts";
 import "./styles/main.scss";
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
@@ -8,6 +9,13 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 cart
 </aside>
 <main class="main">
-images
+    <ul class="desserts">
+    </ul>
 </main>
 `
+
+const desserts = document.querySelector(".desserts");
+
+if (desserts) {
+    desserts.innerHTML = await Desserts();
+}
