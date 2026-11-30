@@ -11,14 +11,15 @@ export const Desserts = async (): Promise<string> => {
 
     return products.map((product: Product) => {
         return `
-        <li>
+        <li class="dessert">
             <picture>
                 <source media="(min-width: 1440px)" srcset="${product.image.desktop}">
                 <source media="(min-width: 600px)" srcset="${product.image.tablet}">
-                <img src="${product.image.mobile}" alt="${product.name}">
+                <img class="dessert__image" src="${product.image.mobile}" alt="${product.name}">
             </picture>
-            <p>${product.category}</p>
-            <h3>${product.name}</h3>
+            <p class="dessert__category">${product.category}</p>
+            <h3 class="dessert__name">${product.name}</h3>
+            <p class="dessert__price">$${product.price}</p>
         </li>
         `
     }).join("");
