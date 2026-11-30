@@ -14,9 +14,8 @@ export const Desserts = async (): Promise<string> => {
         <li>
             <picture>
                 <source media="(min-width: 1440px)" srcset="${product.image.desktop}">
-                <source media="(min-width: 600px)" srcset="${product.image.table}">
-                <source media="(min-width: 375px)" srcset="${product.image.mobile}">
-                <img src="${product.image.thumbnail}" alt="${product.name}">
+                <source media="(min-width: 600px)" srcset="${product.image.tablet}">
+                <img src="${product.image.mobile}" alt="${product.name}">
             </picture>
             <p>${product.category}</p>
             <h3>${product.name}</h3>
