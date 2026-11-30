@@ -1,0 +1,21 @@
+#app {
+    display: grid;
+    grid-template-columns: 1fr 500px;
+    grid-template-rows: auto 1r;
+    grid-template-areas: 
+    "header aside"
+    "main aside"
+    ;
+}
+
+.header {
+    grid-area: header;
+}
+
+.aside {
+    grid-area: aside;
+}
+
+.main {
+    grid-area: main;
+}
