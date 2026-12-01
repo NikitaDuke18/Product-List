@@ -1,0 +1,103 @@
+@use "./variables" as variable;
+
+.dessert {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    &__functional {
+        position: relative;
+    }
+
+    &__image {
+        width: 325px;
+        border-radius: 8px;
+    }
+
+    &__add {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+
+        position: absolute;
+        left: 50%;
+        bottom: 0;
+        transform: translate(-50%, 50%);
+        border-radius: 30px;
+        border: 1px solid variable.$red;
+        padding: 10px 20px;
+
+        &-img {
+            display: block;
+        }
+
+        &-text {
+            text-align: center;
+            color: variable.$rose-900;
+            font-size: 14px;
+            font-weight: 600;
+        }
+    }
+
+    &__counter {
+        display: none;
+        align-items: center;
+        gap: 32px;
+
+        position: absolute;
+        left: 50%;
+        bottom: 0;
+        transform: translate(-50%, 50%);
+        border-radius: 30px;
+        border: 1px solid variable.$red;
+        padding: 10px 17px;
+        background-color: variable.$red;
+    }
+
+    &__plus,
+    &__minus {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 20px;
+        height: 20px;
+        padding: 0;
+
+        border: 1px solid white;
+        border-radius: 50%;
+        background-color: variable.$red;
+
+        img {
+            display: block;
+        }
+
+        &:hover {
+            cursor: pointer;
+        }
+    }
+
+
+
+    &__count {
+        color: variable.$rose-50;
+        text-align: center;
+    }
+
+    
+
+    &__category {
+        color: variable.$rose-500;
+        margin-top: 20px;
+    }
+
+    &__name {
+        color: variable.$rose-900;
+    }
+
+    &__price {
+        color: variable.$red;
+        font-size: 18px;
+    }
+}

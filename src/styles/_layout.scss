@@ -1,6 +1,6 @@
 #app {
     display: grid;
-    grid-template-columns: 1fr 500px;
+    grid-template-columns: 1fr 350px;
     grid-template-rows: auto 1r;
     grid-template-areas: 
     "header aside"
@@ -21,4 +21,10 @@
 
 .main {
     grid-area: main;
+}
+
+.desserts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
 }
