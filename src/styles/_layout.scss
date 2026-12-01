@@ -12,11 +12,15 @@
 
 .header {
     grid-area: header;
+    margin-bottom: 20px;
 }
 
 .aside {
     grid-area: aside;
     background-color: white;
+    height: fit-content;
+    padding: 15px;
+    border-radius: 8px;
 }
 
 .main {
