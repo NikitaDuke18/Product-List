@@ -42,6 +42,12 @@
         &:hover {
             cursor: pointer;
         }
+
+        &:active {
+            .dessert__add-text {
+                color: variable.$red;
+            }
+        }
     }
 
     &__counter {
@@ -103,5 +109,46 @@
     &__price {
         color: variable.$red;
         font-size: 18px;
+    }
+}
+
+.cart {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    &__header {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        color: variable.$red;
+    }
+
+    &__title {
+        font-size: 24px;
+        font-weight: 700;
+    }
+
+    &__count {
+        font-size: 24px;
+        font-weight: 700;
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    &__image {
+        display: block;
+    }
+
+    &__text {
+        font-weight: 600;
+        color: variable.$rose-500;
+        margin: 20px;
     }
 }
